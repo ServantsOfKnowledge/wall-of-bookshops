@@ -1,4 +1,12 @@
 {
+"acquaalta": {
+"from": "https://libreriaacquaaltavenezia.myadj.it/favicon.ico",
+"src": "assets/logos/acquaalta.ico"
+},
+"avantgarde": {
+"from": "https://icons.duckduckgo.com/ip3/weibo.com.ico",
+"src": "assets/logos/avantgarde.ico"
+},
 "barter": {
 "from": "https://www.barterbooks.co.uk/multimedia/generalImages/favicon.ico",
 "src": "assets/logos/barter.ico"
@@ -31,13 +39,25 @@
 "from": "https://static.wixstatic.com/media/2b6d5a_5731ad2f5c4541b0b5fbd63e68093394%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/2b6d5a_5731ad2f5c4541b0b5fbd63e68093394%7Emv2.png",
 "src": "assets/logos/gaysword.png"
 },
+"gleebooks": {
+"from": "https://icons.duckduckgo.com/ip3/www.gleebooks.com.au.ico",
+"src": "assets/logos/gleebooks.png"
+},
+"grandsplendid": {
+"from": "https://acdn-us.mitiendanube.com/stores/004/088/117/themes/common/logo-6026583259152076572-1776168440-71e838522e7f636f1bc0d03d1eca7f4c1776168440.ico?0",
+"src": "assets/logos/grandsplendid.png"
+},
 "grolier": {
 "from": "https://images.squarespace-cdn.com/content/v1/5ed823a0301e2a3b4bea94f0/1591223600432-SMHDCPVGH7K407KRETLN/favicon.ico?format=100w",
-"src": "assets/logos/grolier.jpg"
+"src": "assets/logos/grolier.webp"
 },
 "housmans": {
 "from": "https://housmans.com/wp-content/uploads/2019/06/cropped-TEMP-BANNER4-2-180x180.jpg",
 "src": "assets/logos/housmans.jpg"
+},
+"jimbocho": {
+"from": "https://jimbou.info/assets/img/app.png",
+"src": "assets/logos/jimbocho.png"
 },
 "kitabkhana": {
 "from": "https://www.kitabkhana.in/assets/kitabkhana/images/home/logo.svg",
