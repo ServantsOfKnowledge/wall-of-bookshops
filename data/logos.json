@@ -1,6 +1,6 @@
 {
 "acquaalta": {
-"from": "https://libreriaacquaaltavenezia.myadj.it/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/libreriaacquaaltavenezia.myadj.it.ico",
 "src": "assets/logos/acquaalta.ico"
 },
 "avantgarde": {
@@ -35,6 +35,10 @@
 "from": "https://cdn1.bookmanager.com/i/1212915/favicon.jpg?cb=1565202793",
 "src": "assets/logos/elliott.jpg"
 },
+"galignani": {
+"from": "https://icons.duckduckgo.com/ip3/www.galignani.fr.ico",
+"src": "assets/logos/galignani.ico"
+},
 "gaysword": {
 "from": "https://static.wixstatic.com/media/2b6d5a_5731ad2f5c4541b0b5fbd63e68093394%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/2b6d5a_5731ad2f5c4541b0b5fbd63e68093394%7Emv2.png",
 "src": "assets/logos/gaysword.png"
@@ -49,7 +53,7 @@
 },
 "grolier": {
 "from": "https://images.squarespace-cdn.com/content/v1/5ed823a0301e2a3b4bea94f0/1591223600432-SMHDCPVGH7K407KRETLN/favicon.ico?format=100w",
-"src": "assets/logos/grolier.webp"
+"src": "assets/logos/grolier.jpg"
 },
 "housmans": {
 "from": "https://housmans.com/wp-content/uploads/2019/06/cropped-TEMP-BANNER4-2-180x180.jpg",
