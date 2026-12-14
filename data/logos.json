@@ -1,1 +1,86 @@
-{}
+{
+"barter": {
+"from": "https://www.barterbooks.co.uk/multimedia/generalImages/favicon.ico",
+"src": "assets/logos/barter.ico"
+},
+"champaca": {
+"from": "https://champaca.in/cdn/shop/files/Champaca-Favicon.png?crop=center&height=32&v=1614292059&width=32",
+"src": "assets/logos/champaca.png"
+},
+"citylights": {
+"from": "https://citylights.com/wp-content/uploads/2020/10/cropped-favicon-1-180x180.png",
+"src": "assets/logos/citylights.png"
+},
+"daunt": {
+"from": "https://dauntbooks.co.uk/wp-content/themes/winston/images/favicon.png",
+"src": "assets/logos/daunt.png"
+},
+"diwan": {
+"from": "https://diwanegypt.com/favicon.ico",
+"src": "assets/logos/diwan.ico"
+},
+"dq": {
+"from": "https://cdn1.bookmanager.com/i/7602588/favicon.png?cb=1750023433",
+"src": "assets/logos/dq.png"
+},
+"elliott": {
+"from": "https://cdn1.bookmanager.com/i/1212915/favicon.jpg?cb=1565202793",
+"src": "assets/logos/elliott.jpg"
+},
+"gaysword": {
+"from": "https://static.wixstatic.com/media/2b6d5a_5731ad2f5c4541b0b5fbd63e68093394%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/2b6d5a_5731ad2f5c4541b0b5fbd63e68093394%7Emv2.png",
+"src": "assets/logos/gaysword.png"
+},
+"grolier": {
+"from": "https://images.squarespace-cdn.com/content/v1/5ed823a0301e2a3b4bea94f0/1591223600432-SMHDCPVGH7K407KRETLN/favicon.ico?format=100w",
+"src": "assets/logos/grolier.jpg"
+},
+"housmans": {
+"from": "https://housmans.com/wp-content/uploads/2019/06/cropped-TEMP-BANNER4-2-180x180.jpg",
+"src": "assets/logos/housmans.jpg"
+},
+"kitabkhana": {
+"from": "https://www.kitabkhana.in/assets/kitabkhana/images/home/logo.svg",
+"src": "assets/logos/kitabkhana.svg"
+},
+"lello": {
+"from": "https://livrarialello.pt/wp-content/uploads/2026/05/monograma_livraria_lello.png",
+"src": "assets/logos/lello.png"
+},
+"munros": {
+"from": "https://cdn1.bookmanager.com/i/7600348/favicon.png?cb=1460574412",
+"src": "assets/logos/munros.png"
+},
+"newbeacon": {
+"from": "https://images.squarespace-cdn.com/content/v1/58df72bccd0f6881b76f209a/1530050175237-1GKWJ49FYW1T82N615WP/favicon.ico?format=100w",
+"src": "assets/logos/newbeacon.png"
+},
+"pendulo": {
+"from": "https://pendulo.com/images/favicon.ico",
+"src": "assets/logos/pendulo.ico"
+},
+"powells": {
+"from": "https://icons.duckduckgo.com/ip3/www.powells.com.ico",
+"src": "assets/logos/powells.ico"
+},
+"readings": {
+"from": "https://www.readings.com.au/favicon.ico",
+"src": "assets/logos/readings.ico"
+},
+"shakespeare": {
+"from": "https://www.shakespeareandcompany.com/apple-touch-icon.png",
+"src": "assets/logos/shakespeare.png"
+},
+"square": {
+"from": "https://icons.duckduckgo.com/ip3/www.squarebooks.com.ico",
+"src": "assets/logos/square.png"
+},
+"unity": {
+"from": "https://www.unitybooks.co.nz/favicon.png",
+"src": "assets/logos/unity.png"
+},
+"wcf": {
+"from": "https://icons.duckduckgo.com/ip3/www.womenandchildrenfirst.com.ico",
+"src": "assets/logos/wcf.png"
+}
+}
