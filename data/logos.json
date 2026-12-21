@@ -20,12 +20,12 @@
 "src": "assets/logos/citylights.png"
 },
 "daunt": {
-"from": "https://icons.duckduckgo.com/ip3/dauntbooks.co.uk.ico",
+"from": "https://dauntbooks.co.uk/wp-content/themes/winston/images/favicon.png",
 "src": "assets/logos/daunt.png"
 },
 "diwan": {
-"from": "https://diwanegypt.com/favicon.ico",
-"src": "assets/logos/diwan.ico"
+"from": "https://diwanegypt.com/wp-content/uploads/2022/07/cropped-Diwan-Logo_New-08-180x180.webp",
+"src": "assets/logos/diwan.webp"
 },
 "dq": {
 "from": "https://cdn1.bookmanager.com/i/7602588/favicon.png?cb=1750023433",
@@ -53,7 +53,7 @@
 },
 "grolier": {
 "from": "https://images.squarespace-cdn.com/content/v1/5ed823a0301e2a3b4bea94f0/1591223600432-SMHDCPVGH7K407KRETLN/favicon.ico?format=100w",
-"src": "assets/logos/grolier.webp"
+"src": "assets/logos/grolier.jpg"
 },
 "housmans": {
 "from": "https://housmans.com/wp-content/uploads/2019/06/cropped-TEMP-BANNER4-2-180x180.jpg",
@@ -68,7 +68,7 @@
 "src": "assets/logos/kitabkhana.svg"
 },
 "lello": {
-"from": "https://upload.wikimedia.org/wikipedia/commons/2/22/Decus_in_Labore_-_Livraria_Lello.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+"from": "https://livrarialello.pt/wp-content/uploads/2026/05/monograma_livraria_lello.png",
 "src": "assets/logos/lello.png"
 },
 "munros": {
