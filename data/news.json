@@ -1,6 +1,54 @@
 {
-"updated": "2026-12-30T07:55+00:00",
+"updated": "2026-12-31T07:57+00:00",
 "items": [
+{
+"t": "Chicago Bookstores & Literary Landmarks",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWS0zVDBZdElhdWlhMVJQV1dlTmJzdUpEYnZzQUZ3YjhIbUZJQkhOUWY3ekVMOEZOOHc5Y2ZtV1RMN2EtQjFNV042dkdad2FFeHVybDl6QmV2S1hUX1FiWGRMSkRIU2VhS1BDb3h3YkpvZDZnNEFqeUlCQVpNZE83ams2TG1QU1ExUWdnWVNhbnRkaTJwT3pfa1hCMjlJYWx4NUpFcA?oc=5",
+"src": "Enjoy Illinois",
+"d": "2026-12-30T18:02+00:00"
+},
+{
+"t": "8 Most Neighborly Towns On The Gulf Coast",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZlpVSFdBT2lFUW10dEpSVUlyejRaa3JlVV9qRVRyemJBMjVUWTBjRGlZVHZyUWRac0djMGdYUW1VUG1TcWFLTkRNS0U5VkhhdC1IOTNBYlBXZkR5aUpkTDhTZEl2SnR3eDY2OWNzOWxXTTM0ajI5N0pXeXJVOGxPWWI0dDUwYm8?oc=5",
+"src": "WorldAtlas",
+"d": "2026-12-30T18:00+00:00"
+},
+{
+"t": "Argosy Book Store: New York's Oldest Independent Bookstore at 100",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ENGUxcVZjWmVNYlItVURJb2JMcWkxZURXcENORF9qYTRCV2ZjTjJXTGotbS1lLUZvUXJTN010Q2x1b1NGbERkY293cnhkeDVnYW9ERXVFZUJac191eHJ0bktrQ2ZGRFVDYlE?oc=5",
+"src": "stupidDOPE",
+"d": "2026-12-30T08:50+00:00"
+},
+{
+"t": "Dorset neighbours turn spare bedroom idea into award-winning bookshop",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeDItcVo4dU5vdXRfLThILUVnMFpLc2hmSVZVTlVFLTBmTmxKQnBTRktMWE9PUjlGZk5jZ29RWng1VmtpRi1YOERhOEJrU3U4Ri1aaFNlejFXcWttR2g5WHhPRmJReHhFd2NsV2VxZ0JmeWFvcDFCaVhwOVZMRGplUHNxNW5pVGpHazljVC1sY1IyZkF4djYwWVFPZw?oc=5",
+"src": "Bournemouth Echo",
+"d": "2026-12-30T05:00+00:00"
+},
+{
+"t": "Flash flood warning issued for Sonoma, Napa and Marin counties Tuesday night as storm slams North Bay",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VYm5pWDY3NHRxOGs5YzhWNHZkVm1nVHJRaV9Vb1dHbzU2Q1ZsbjNVQ3ZBekZPS1FZdkV3ZW9EdkF0c2hYQll3QTRkT09wb3RxNFpJT2tRYVp3WF9zdzVHYXI2Y1ljRzNnWmhwaERB?oc=5",
+"src": "The Press Democrat",
+"d": "2026-12-30T04:46+00:00"
+},
+{
+"t": "This week’s bestsellers at Southern California’s independent bookstores",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcExVNWlQbjBWVTZSdG1LdkNMbXlFTzAyZ29tVEpCdWV4Y0xHSVFnTWJMYVJPWE9BODhKZVlNVzZqUWNWRVA2THhUN2NJdDlfZVJvMTIwLUlzeS16bTd6ekw2bmRycWdEa1BLSXhicElDU2VhcDBhS0hTTWRxcGxVQWVyVWR2WS1ucmJIWVVJVGtXU05lZVZLcmVzdjVBdmRsb3NSaG0xUk43alVTaEJ0eg?oc=5",
+"src": "Los Angeles Daily News",
+"d": "2026-12-30T02:18+00:00"
+},
+{
+"t": "Donated 1942 copy of The Hobbit sells for £5,200",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kbzJkWFBqNTNYZVREY3RpYXpxUlFmazZ1eXRBbkRGc2UzQWpZaUtJdlJyVUVWUHB4SkJkM2g2UlFfbDRsc3R3Qk1KcG5nVEc0RFFsTVNfVU5uMVFKWVE?oc=5",
+"src": "UrduPoint",
+"d": "2026-12-29T13:20+00:00"
+},
+{
+"t": "In 1997, a Birmingham bookshop worker bought a Harry Potter paperback for about £3.50; 27 years later, it",
+"u": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPRVcwRUJrYzlna2FJamYzS0Fib2JGWU5pcHVpRV9ybnJsaEJEdW1jOEJUVU5BM1NjTlAyUjZqaUl5T29TeGgzUHBFakI4SGFGZUt4LUg0bWFiRkgwcWZ1VElJbGI0eFhUcld0UWZJemwtRmhrVHNiSUp3czg1MzZBd1p2dmpCT1NVNU5VY2pRYjVFakotSUVTMW9ER3NvczFyRUp6X195QV9HZ1gtYmRwYjB5bmVEZkJudnA2UjV1RnFHZ3EtVGQ5MlRuUzZGV2VpRDlSLXMyanFXUnBCLVVZYzI1LUZRUXdVTWpCQ1FYczc1OEdVRFd3dldjX0ZwMzlCTG1yWDl0SEN2aF9XYnZieWZHUTlsclJFWE5WZ0t4cndVZWUzUWtDN0FIdFlKRklERDlMSFdZd9IBvAJBVV95cUxNajRjVF8tbUxjQm9CNnU1NDNnZ0RFZk05OU9oN1FzeVY4SWpGRm9NV0Y5eV9VSUNWWGVtQ0U4dTlGSEtpSFY4Z2JKcEg2ZGhkM3BGTmdCekhGdC1XVXpBQjBjSnMtMWxJQmVNNEJoZWNPSnBHVW1EVjJIdHVqVlNqX0sxTFlaWHEtcXotV2k4VV9oaC13d1M5WFZ1b3ZNbW5zb2tNTGRLQlZLNVA0cHRCakVhZjRqOXZ5MnNCN1RMcnFiVXVhN1NOVkxPaVlQejI0N2lEWWpqZ1dGaFN6LWhvYWI4d3JYUXFfS1IzSFF6ek90R0hIUjZaYk1wdTlDREF5SDhla3hVeTR3U1FWUEs3N1Z0N1dGM2lDZGNROXp2LVlvb3lwR2Y4QUNyaG1aajk0M0tPTzZrUzhhcTRS?oc=5",
+"src": "The Times of India",
+"d": "2026-12-29T09:36+00:00"
+},
 {
 "t": "McNally Jackson Opened on Prince Street in 2004 and Grew to 5 New York Bookshops Plus Its Own Imprint",
 "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcjFIRnBKNlZ4dVZQQm5kVGx6UWVENWxsdHhyWVdRUV80ZTZsb1djcmY0QVNRSDJQcnU4SVozZGhOSlMySDRqSXJQUkxxVGRBLUxfVHZvN0REWmZCVmNlTm9jU3hZb3NpV0FOR0c0ZFBpMHh3ZVl0WXV5RzFOR0dpYnM0MFlyb2JFOWxjMjVHQnVYd2hqZE9Zc0lBRWlkT2s1emdhRTNoQ2RUOEdjNW5nX3BRX0dXVHdwRmZSbjUtV2hERHlBN2VkUXJ3anpKdw?oc=5",
@@ -9,7 +57,7 @@
 },
 {
 "t": "2026 Has Been a Year to Remember for Indian Book Publishers",
-"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLXBBcmpOMV9DWEloTVZhZEpPZDJGaGoteHlkTXpEamdCdHdodXBaNmUyRFgwQ081cm1GaXl1dTFuN1VOb1ZDWUhPbXhGSXZHZEFJSlpub2l6bWlyY0NWV0NpaXFxWkMwVEtuNXJCTTRQXzJ1cm9lbmVPT1BwS1JLbHpzRkNKbWtZSWdqctIBnwFBVV95cUxPaEtPcThsajZ4MGpHdVRWREpLaklZa2JhMlBtb19xLUNzbnhYZEhjUVFfMVVVMkE4X1MxQ2t0SHlMNy1BeHViMExLLUtmNmQ2VjVRSG1wQ1F1X25aQnExV2xUYXo1eG1iSFZ1TFdUVXR3bFd1ZFJyNGhnMWxpbmFNMHQ3dkFrVjhjcFpoNl9zc2JYbVJ3d2VFdzB3S2FMeWs?oc=5",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT2YyUHFZQXc5X3lwUWp5cmRTa0ctbl93NzNJYW81YXc5NXExaWtrVGtNNVp1d1RJSFNCNU5OTDh5bmt1Rl83RnF0V0FNUkdKa0RLNmxQbjM1ZHVDRjdLSVlOT1dJcE9rc0Z0dzVIQ3BqUk11ZnQ1UTBrbzJIdXpSVkdCM0NsYWtMSzgzTFVLM1VNR3R3bU9rbEN30gGfAUFVX3lxTE9oS09xOGxqNngwakd1VFZESktqSVlrYmEyUG1vX3EtQ3NueFhkSGNRUV8xVVUyQThfUzFDa3RIeUw3LUF4dWIwTEstS2Y2ZDZWNVFIbXBDUXVfblpCcTFXbFRhejV4bWJIVnVMV1RVdHdsV3VkUnI0aGcxbGluYU0wdDd2QWtWOGNwWmg2X3NzYlhtUnd3ZUV3MHdLYUx5aw?oc=5",
 "src": "TheWire.in",
 "d": "2026-12-29T04:22+00:00"
 },
@@ -27,8 +75,8 @@
 },
 {
 "t": "Community book drive aims to restock Lulu M. Ross Elementary shelves after fire",
-"u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUFh5bHhyWG80WTVuWlRscThQcDlxOG9YalJhWWxucTczQ2c4OXhnYklyakEyVmZBdlh3blBaSlFQWlRJV2k4bmZ2UGFoQmRpaTQ5RGdHLVZEbHphZzlDb2dnNHQ1MXU2SV8tQzdReFVMcTgwLWc1aVpFTWpOSnBqTi1mdmI5dnZxQUhkUjdGUDJsb1Fyb01YdlVHQWJsdGl1NU4wV2h5LVdrTHNMbVR1T0gtMFNfUWJ3djJ5WWp2OW5fRGpZcmdqYnM1YmYwS3pDNGNBM3E1YlVCekhvdW1icFZWQXhSdnNlUGc?oc=5",
-"src": "WDEL",
+"u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORXNpT1RVclVSU3pfZlpxMFp5S25rVDJLLWpLY21kQUFkQ1BuZkw0Tnl5aERBZUZJSWkzNDRHNU5sRVIxdmVNVDd0b19rSXdrX2wxV0VLeDA0MlViV194dG5KeDJrSmk5ZndFem95azdCR1hZYVAwUS0xTHNGcnk1dmNYX04xM1JoQ1BSMXBMQlJjWXFmZFRwdEFPUGsybmhSSjkxRXMxcVVsTzhSQUtUdV9SbmxTTEJVZVlxcnlIMkRIRVVSelUxZl9obmJQUUVDUWc5RmJNb19rZXpKZGMzQUNpM0s4R0RacHdSREpR?oc=5",
+"src": "CoastTV",
 "d": "2026-12-28T13:00+00:00"
 },
 {
@@ -42,12 +90,6 @@
 "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQa25RdDJDMjdQc05obHg3TXBvQ2ZFdFV3TjVqaVQydkVFZ2tVdVBsVm9TV2NqRkZzT1BnTWtMc2xmUVZNTTNYUi1sMkx2TXpQcFM3bkpyaUxsOVVlQS0wSzB1d3pSdGtRbXg0OUl4ZW9aTFZYRXlqYllwcWZkaVNWRV9hUEptdm9RUzliLW9RVDdZTE9sU01XTzIwRlJfRjJINHpNcVBhbXNXX2FoZUcxWHg3ZlZmeGVydkVHX0NQNmh0ODJXWEJPY2F6bXBzdHdQWFZr?oc=5",
 "src": "Trinidad Guardian",
 "d": "2026-12-27T18:00+00:00"
-},
-{
-"t": "In 1997, a Birmingham bookshop worker bought a Harry Potter paperback for about £3.50; 27 years later, it",
-"u": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPRVcwRUJrYzlna2FJamYzS0Fib2JGWU5pcHVpRV9ybnJsaEJEdW1jOEJUVU5BM1NjTlAyUjZqaUl5T29TeGgzUHBFakI4SGFGZUt4LUg0bWFiRkgwcWZ1VElJbGI0eFhUcld0UWZJemwtRmhrVHNiSUp3czg1MzZBd1p2dmpCT1NVNU5VY2pRYjVFakotSUVTMW9ER3NvczFyRUp6X195QV9HZ1gtYmRwYjB5bmVEZkJudnA2UjV1RnFHZ3EtVGQ5MlRuUzZGV2VpRDlSLXMyanFXUnBCLVVZYzI1LUZRUXdVTWpCQ1FYczc1OEdVRFd3dldjX0ZwMzlCTG1yWDl0SEN2aF9XYnZieWZHUTlsclJFWE5WZ0t4cndVZWUzUWtDN0FIdFlKRklERDlMSFdZd9IBvAJBVV95cUxNajRjVF8tbUxjQm9CNnU1NDNnZ0RFZk05OU9oN1FzeVY4SWpGRm9NV0Y5eV9VSUNWWGVtQ0U4dTlGSEtpSFY4Z2JKcEg2ZGhkM3BGTmdCekhGdC1XVXpBQjBjSnMtMWxJQmVNNEJoZWNPSnBHVW1EVjJIdHVqVlNqX0sxTFlaWHEtcXotV2k4VV9oaC13d1M5WFZ1b3ZNbW5zb2tNTGRLQlZLNVA0cHRCakVhZjRqOXZ5MnNCN1RMcnFiVXVhN1NOVkxPaVlQejI0N2lEWWpqZ1dGaFN6LWhvYWI4d3JYUXFfS1IzSFF6ek90R0hIUjZaYk1wdTlDREF5SDhla3hVeTR3U1FWUEs3N1Z0N1dGM2lDZGNROXp2LVlvb3lwR2Y4QUNyaG1aajk0M0tPTzZrUzhhcTRS?oc=5",
-"src": "The Times of India",
-"d": "2026-12-27T17:10+00:00"
 },
 {
 "t": "What were readers buying in 2026? Bethesda’s Wonderland Books’ bestsellers offer clues",
@@ -156,12 +198,6 @@
 "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTlh5VHlxX0Njc3RDaWRjMW01Skc5cWFScy1xYTFSTTRyWm5rTEFpUGtNb2RSNHJkVjVxZEVZLXQtenA0ZkZLV1FOX2E5VUROQUNHLUdEWkkwY3ZUVTlZQUU5VGQ4cUtSTlVqNkRnd3FKeHRqeG01VzY0WFpwbEJIeGE2Y0FlNkFvakhXbXFfVUhIT29zWDVtQkxmRi1qcTVGREEzb1I5Uml4VVAwWDd1eFdrOEdiejFJUEEyVlFwMjBqY3hDV211djg1dGhSbGpVWUZLQ3JB?oc=5",
 "src": "Post and Courier",
 "d": "2026-12-23T10:00+00:00"
-},
-{
-"t": "This week’s bestsellers at Southern California’s independent bookstores",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcF9rdXRUNE1raExxV2x0SThUNUMyMXUwaHNSblNaYndNNDgwMDRTNG1jV2RsQW9qZ1R0a0tFS3RWNUxJSndhUW50cDhNNG5PMlprMFRfeXoyanN3VXoyYkQ4UHNZTFdWUUFQQ2YtNzZQQnRiRWJVX0pqOVNqR2JaWFJUb2JDTUdHdDRwd04wamJpZVFxdTFZblBDaG1YcWU4dkJjTWVLWFRNTmZTc0RtTA?oc=5",
-"src": "Los Angeles Daily News",
-"d": "2026-12-23T02:10+00:00"
 },
 {
 "t": "Ann Patchett’s Bookstore Staff Recommends 7 Must-Read Historical Fiction Books Every Reader Will Love This Season",
@@ -324,42 +360,6 @@
 "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVmxxQ0pHRkFmQlJpWUx5WGRjeEo2ZHVvU0liLVdRU3FqVFRHeTVHc29LcjdmcUxkVkVPWDlCODB1Mm5yenhpaXVpOHZzQ01tUTBISEprRlRhYzJOS3Ryc2RUcHhhMXVRc2l4VmZObC1FT3E3VGhtZDBZMlVnYk15cTdtallvVEhMQzdv?oc=5",
 "src": "Yahoo",
 "d": "2026-12-18T23:48+00:00"
-},
-{
-"t": "Haverford Twp.'s Year In Business: New Supermarket Coming, Restaurants Close, FBI Raids Art Dealer",
-"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTkZlNGNEQktXa1ZBd3ZlQ2VoMnp6TkRHV0JBV0tmaDZmQjU4NF80d19qZE9SWk1QQVIyVUIzS1dSLUpIVENvMDFtRWN3MWJlLTR4OE9CUVR0SXF3bDRrd2NIazVtRUtMNjlDZDBoQ0dYRXZ0NGtVdGNfRFdvRDFWUWQwa2ZRSnBpX1RxLTgyd3h6SndzcnoyNm90dHVJY2dvSFFPcHNUTUI2RHJLZGxMX19qUDgwQdIB4gFBVV95cUxPejV6UWRkdDNES0NjQWpyTlRKdnJWdVhIbVMwbzh6WGNvcjZPY0QzRUdSSWlBU3lpTGxvemZDZWVUSy1aakZuY3lOelFYX1hCRFIwaThjeEVvR1Q4TDE3ZFVoczhlOHc4TnhNX0lrdTBUUU5fWldLcUNHZUZuTGFjd01oU2dlVDBZdXduVm9ra25nR1lEU2lGaGt5T3lwZldzWjBzdkZRQU1iNUxDR0xoM1d5ejFKMlRrQzJtM3A1dE54Y0dndy1fSmFzLWNhczd3Ym93eEM5cGVVVl8yamd1YVF3?oc=5",
-"src": "Patch",
-"d": "2026-12-18T19:40+00:00"
-},
-{
-"t": "James Patterson Is Giving These Massachusetts Bookstores A Holiday Bonus",
-"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUS1qSHZlVWpuQm9QWHBvOXZUUkdzTU9wbkZkQWpGT2RPMk14RHlhVzRFNmNaRF82NUdzdkRXRHpTeHAtVEgyVllIVzl0QlU1SHRZRDRma1N5UG5BeWVIeFYyZ0x2b1Z1bm1ncXFjcVJWbkJ3STh5Nk1nRURjUTZWdjZsSnQ2T2FzNGtjaXREeXNaeVZxcFd4UklWMDEtM1ZKU242dldFZlplMmMtWVE?oc=5",
-"src": "Patch",
-"d": "2026-12-18T16:41+00:00"
-},
-{
-"t": "14 independent Alabama bookstores perfect for finding your next read",
-"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYzE3dGVYeDIzYi1WYXFhbmVVRDFkZl90SmlyTTNZOVNFWVpiRk1DUUw4UEtFazhxSm1neTRpcmlvaklNa1pMdG10WGRNVkdtUW5xcHczOVlJTGJIemQ5YlJnSGR6RXhXdWpGWl9acTlYRGFEdDFxSmhoUGlVcDFEZy1lLUFZQktyT3czblo4T3luNUtQbVlrbDQxc25qX0JmSXByZDg3RFbSAbwBQVVfeXFMTWlFZW9WcXRGUnUyLTlaby1YYzdqVkRCSjQ5RmNZWWpwSUVhanh6ekxZOUhNYnZOXzdnLUhXQ0FvWGRxSU1RZXNKdlJsUmVta19XeUwwaWFOU1ZnQ0w3UXhWZFRmc0hMQVotZmlTR3hrX0g0VW90dUZUd3hkSUMwSUIzbHg3dV9qV0tJMzlGN25LQW9CR1h3S2c0MWJ1a09YbTVTc0tFS2xZUDl2QmxjZkpacERiYWNPYlVnRHI?oc=5",
-"src": "AL.com",
-"d": "2026-12-18T14:29+00:00"
-},
-{
-"t": "Between the lines | Literature festivals 2027",
-"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbFoxQ2FQQVVTN0hpM25qM19CbzJ4VUI0bm5ON2JQaTNlUTFkM1RYUTRhcGdtQVdrWmxWRnVVbDRoeVBaR0p6aVBfM2lsZ1IyeXloUjB5NWlMSmJqaXQ1cGpUbmVFTHh4dzlEZ0dybjRzZmE0aEdNakcxSkRXbXJTbGhLQjZ5M1hXekhpaE95MlUyMmV5cWRxNklPaEMwUGVtdUE0b0x6dHlMYlRGai03bVBBSnNXMWROTlc4VkRoSXhxUdIBwgFBVV95cUxQbFoxQ2FQQVVTN0hpM25qM19CbzJ4VUI0bm5ON2JQaTNlUTFkM1RYUTRhcGdtQVdrWmxWRnVVbDRoeVBaR0p6aVBfM2lsZ1IyeXloUjB5NWlMSmJqaXQ1cGpUbmVFTHh4dzlEZ0dybjRzZmE0aEdNakcxSkRXbXJTbGhLQjZ5M1hXekhpaE95MlUyMmV5cWRxNklPaEMwUGVtdUE0b0x6dHlMYlRGai03bVBBSnNXMWROTlc4VkRoSXhxUQ?oc=5",
-"src": "India Today",
-"d": "2026-12-18T13:27+00:00"
-},
-{
-"t": "Singapore’s independent Chinese-language bookshops seek ways to survive | Lianhe Zaobao",
-"u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNems4LTBtdjdzVzNNUnRsREE4N2hzLVkxcFpSRUhfU1JwUTU1UjRPMzVaTEk5SjEyWnctUDFodVEyX2sycHBjWGpnYUVRT3hFZTNYUE9KN1NZZ3FRQnNmSFlpQTRvVXl0ZjBhQW5SOVNfOENSRkhDcHRUUGtkazdkSHRvdGVaR25IUTNrZnkzeW02SEwzdkdaNFBScG5rTVlLVEZjSUNHV214U3RkTXAwZUhzWHRqV1NQRm9iVUlVRllFM3hRNGtNcndXR1hMckhNc2FFZUJtY3F1aWhMd2pBMDRlMTVRTXQ3bnNKTEN4dVNhakpQS3B1d0YwaEFJNUhDR2E0?oc=5",
-"src": "联合早报",
-"d": "2026-12-18T13:00+00:00"
-},
-{
-"t": "An Atlanta house once marketed for demolition finds new life as a bookstore",
-"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUUl1ZWZaY25qRm8xVjhPdnlGMGN0YVJsNE1ONU1zRENJNUwtbDhKSzRldk5aRVBHM2R3TU44a2lvT3lxSnJYU2M3U1RyNzgyeUhhcnRwbTZWbXNFYVR0MlMwWlplb2xXcFA5aE9NMnF1V0dNM245QXVydW9mQXFIR0pKR2V4NGx2Wm54VW1YdzdOVTFpRFhmeGpReHE4MlBpUWZnel9lMXY5WVZqN1Jj?oc=5",
-"src": "Axios",
-"d": "2026-12-18T11:27+00:00"
 }
 ]
 }
